@@ -1,0 +1,126 @@
+# Skills
+
+A curated catalog of agent skills, MCP tools, and original playbooks for building a professional ten agent team.
+
+Snapshot date: 2026-12-16. Stars and licenses were checked through the GitHub API on that date. Stars show spread, not quality.
+
+This repo links upstream projects. It does not copy upstream code or skill text. Original playbooks live in `skills/`.
+
+## How to use
+
+1. Pick a category below.
+2. Check license and safety notes.
+3. Scan third party skills before installing them.
+4. Start read only. Mutating, publishing, sending, spending, and account actions need explicit approval.
+5. Use the original playbooks in `skills/` as the local operating layer.
+
+## The first ten (10)
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| awesome-design-md | design | Brand DESIGN.md design systems | Start a UI with a clear visual system | 141209 | MIT | adopted | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
+| ffmpeg-skill | video | Local ffmpeg editing tools for agents | Cut, caption, reframe, export video locally | 17096 | MIT | adopted | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| blender-skills | 3d | Blender production skills | 3D scenes, assets, renders | 8233 | MIT | optional | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) |
+| last30days-skill | research | Recent social and web research | Trend and topic research with sources | 84905 | MIT | adopted | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| superpowers | project-management | Agentic development methodology | Spec, plan, build, test, review workflow | 338844 | MIT | adopted | [obra/superpowers](https://github.com/obra/superpowers) |
+| plannotator | review | Plan and code annotation workspace | Human review of agent plans and diffs | 17449 | Apache-2.0 | adopted | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) |
+| context-mode | accounting-context | Context saving and output sandboxing | Large tool outputs and token control | 41498 | NOASSERTION | studied | [mksglu/context-mode](https://github.com/mksglu/context-mode) |
+| CLI-Anything | hands | Make software agent native through CLIs | Wrap tools and APIs for agents | 74005 | Apache-2.0 | adopted | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
+| orca | supervisor | Run a fleet of coding agents | Parallel workers and supervision | 187476 | MIT | studied | [stablyai/orca](https://github.com/stablyai/orca) |
+| t3code | remote | Control coding agents remotely | Remote control room pattern | 102296 | MIT | studied | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) |
+
+## The fourteen content tools (14)
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| claude-video | video-analysis | Watch video through frames and transcript | Analyze a reference video | 23741 | MIT | adopted | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) |
+| Apify MCP | data-mcp | Apify scrapers through MCP | Structured public data collection | 21072 | MIT | optional | [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) |
+| YouTube MCP | data-mcp | YouTube API and analytics through MCP | Channel and video data | 623 | MIT | optional | [ZubeidHendricks/youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) |
+| Anything to NotebookLM | research | Send sources into NotebookLM | Research notebooks, podcast, slides, quiz | 6668 | MIT | optional | [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) |
+| YouTube Agent Skill | content | YouTube scripts, hooks, retention, SEO | Plan and improve YouTube content | 10253 | MIT | adopted | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) |
+| Instagram Agent Skill | content | Instagram reels, captions, caption lint | Plan reels and captions | 13468 | MIT | adopted | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) |
+| Video Shotcraft | video | Cinematic Remotion product promos | Professional product video shots | 27359 | Apache-2.0 | optional | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) |
+| OpenMotion | video | Editable motion graphics from reference | Motion templates and exports | 20027 | Apache-2.0 | optional | [nexu-io/openmotion](https://github.com/nexu-io/openmotion) |
+| Stickman Director | video | Script to stickman animated video | Faceless explainer videos | 12028 | MIT | optional | [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) |
+| Remotion Skills | video | Official Remotion agent skills | Programmatic video with React | 9508 | not shown | optional | [remotion-dev/skills](https://github.com/remotion-dev/skills) |
+| FFmpeg Skill (content set) | video | Captions, reframe, silence and export finishing | Finish short form video locally | 17096 | MIT | adopted | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| Herk Edit Kit | video | Transcript driven reel editing kit | Talking head and short form edits | 3622 | NOASSERTION | studied | [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) |
+| Claude Shorts | video | Named in reel, exact upstream not verified | Shorts workflow research | unknown | unverified | studied | unverified, no URL invented |
+| OpenMontage | video | Full AI video production pipelines | Script to rendered video studio | 88842 | AGPL-3.0 | optional | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) |
+
+## Ahmed Ashraf reel five (5)
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| Agent Skills specification | standards | Open Agent Skills specification | Write portable SKILL.md skills | 28185 | Apache-2.0 | adopted | [agentskills/agentskills](https://github.com/agentskills/agentskills) |
+| Context7 | docs | Current official library documentation | Avoid deprecated APIs | 66484 | MIT | adopted | [upstash/context7](https://github.com/upstash/context7) |
+| Graphify | codebase | Codebase knowledge graph | Understand a project before editing | 161531 | Apache-2.0 | adopted | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) |
+| 21st MCP | design-components | Search and generate UI components | Component ideas through MCP | 7062 | ISC | optional | [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) |
+| Strix | security | AI penetration testing | Authorized security testing only | 80661 | Apache-2.0 | studied | [usestrix/strix](https://github.com/usestrix/strix) |
+
+## Researched additions (15)
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| ui-ux-pro-max-skill | design | Professional UI UX design intelligence | Landing pages and product UI | 164305 | MIT | adopted | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| impeccable | design | Design critique and polish vocabulary | Remove generic AI looking UI | 127095 | Apache-2.0 | adopted | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
+| taste-skill | design | Art direction and browser check for agents | Professional visual taste | 129793 | MIT | studied | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| Agent-Reach | research | Read and search many public platforms | Live research adapter | 121041 | MIT | optional | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) |
+| browser-use | browser | Browser infrastructure for agents | Web tasks and visual checks | 123645 | MIT | studied | [browser-use/browser-use](https://github.com/browser-use/browser-use) |
+| chrome-devtools-mcp | browser | Chrome DevTools for coding agents | Inspect, debug, screenshot web UI | 63769 | BSD-3-Clause | optional | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| hyperframes | video | HTML to MP4 video editor | Motion video rendering | 107605 | Apache-2.0 | optional | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| MCP reference servers | mcp | Reference MCP servers | Tool layer patterns | 92925 | NOASSERTION | adopted | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
+| CrewAI | agents | Role based multi agent framework | Agent team patterns | 61940 | MIT | studied | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) |
+| LangGraph | agents | State graph agent runtime | Durable agent workflows | 46384 | MIT | studied | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) |
+| LlamaIndex | data | Document and data framework | RAG and document intelligence | 53272 | MIT | studied | [run-llama/llama_index](https://github.com/run-llama/llama_index) |
+| open-code-review | review | Deterministic plus LLM code review | Line level review | 59497 | Apache-2.0 | studied | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) |
+| astryx | design | Agent ready design system | Consistent product UI | 36405 | MIT | studied | [meta/astryx](https://github.com/meta/astryx) |
+| stitch-skills | design | Agent skills for Stitch MCP | Design generation workflow | 18238 | Apache-2.0 | optional | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
+| n8n | automation | Workflow automation platform | Operator automations beside agents | 214296 | NOASSERTION | studied | [n8n-io/n8n](https://github.com/n8n-io/n8n) |
+
+## Official collections (6)
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| Anthropic skills | collections | Public Agent Skills repository | Official skill examples | 208562 | not shown | studied | [anthropics/skills](https://github.com/anthropics/skills) |
+| Vercel agent skills | collections | Vercel official agent skills | Web and deployment skills | 35986 | not shown | studied | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
+| OpenAI skills | collections | Skills catalog for Codex | Official Codex skills | 30319 | not shown | studied | [openai/skills](https://github.com/openai/skills) |
+| Microsoft skills | collections | Skills, MCP, custom agents for SDKs | Microsoft SDK grounding | 3345 | MIT | studied | [microsoft/skills](https://github.com/microsoft/skills) |
+| Google skills | collections | Agent skills for Google products | Google product workflows | 26155 | Apache-2.0 | studied | [google/skills](https://github.com/google/skills) |
+| Hugging Face skills | collections | Hugging Face ecosystem skills | Models, datasets, spaces | 11512 | Apache-2.0 | studied | [huggingface/skills](https://github.com/huggingface/skills) |
+
+## Discovered on GitHub search (9)
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| VoltAgent claude-code-skills | collections | Curated collection of agent skills | Discover specialist skills | 38139 | MIT | studied | [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) |
+| awesome-claude-code | collections | Curated Claude Code resources | Discover tools and skills | 60124 | NOASSERTION | studied | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) |
+| Agent Skills for Context Engineering | context | Context engineering for agent systems | Multi agent context design | 18532 | MIT | studied | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
+| marketing skills | marketing | CRO, copywriting, SEO, analytics skills | Product launch and growth | 66630 | MIT | studied | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| social media research skills | research | Social outlier and competitor research | Content research | 9580 | MIT | optional | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) |
+| social-media-skills | content | Social strategy, writing, video, analytics skills | Content operations | 593 | MIT | studied | [social-media-skills/skills](https://github.com/social-media-skills/skills) |
+| Cloudflare security audit skill | security | Multi phase security audit skill | Authorized audits with verified findings | 88126 | MIT | studied | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| NVIDIA SkillSpector | security | Security scanner for agent skills | Scan skills before installing | 29831 | Apache-2.0 | studied | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
+| MasrKit | arabic | Egyptian Arabic UX and RTL product skills | Arabic and Egyptian products | 4 | MIT | studied | [asasemahmed/MasrKit](https://github.com/asasemahmed/MasrKit) |
+
+## Original playbooks
+
+See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection.
+
+## Docs
+
+- `docs/selection-guide.md`: how to choose a skill.
+- `docs/safety-and-license.md`: safety and license rules.
+- `docs/arabic-quick-guide.md`: Arabic quick guide.
+- `catalog/catalog.json`: machine readable catalog.
+
+## Validation
+
+```bash
+python3 scripts/validate_catalog.py
+python3 -m unittest discover -s tests -v
+```
+
+## License
+
+Original content in this repo is MIT licensed. Upstream projects keep their own licenses. Check each upstream before reuse.
