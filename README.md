@@ -103,9 +103,24 @@ This repo links upstream projects. It does not copy upstream code or skill text.
 | NVIDIA SkillSpector | security | Security scanner for agent skills | Scan skills before installing | 29831 | Apache-2.0 | studied | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
 | MasrKit | arabic | Egyptian Arabic UX and RTL product skills | Arabic and Egyptian products | 4 | MIT | studied | [asasemahmed/MasrKit](https://github.com/asasemahmed/MasrKit) |
 
+
+## Anthropic official seven (2026-12-21)
+
+Studied at Ahmed request. Patterns rewritten in our own words into three original playbooks: campaign measurement loop, agent launch grading, skill authoring eval. No upstream code or text copied, nothing installed, no paid API run.
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| anthropic-skills | skills | Agent Skills examples and specification patterns | Write and vet portable SKILL.md skills | 210440 | Apache-2.0 most folders | adopted | [anthropics/skills](https://github.com/anthropics/skills) |
+| anthropic-knowledge-work-plugins | marketing | Role plugins for marketing, data, engineering | Campaign plan, performance report, competitive brief | 38510 | Apache-2.0 | adopted | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
+| anthropic-launch-your-agent | agents | Interview, scope v0, launch, grade, schedule | Starting any new agent with a definition of done | 1762 | Apache-2.0 | adopted | [anthropics/launch-your-agent](https://github.com/anthropics/launch-your-agent) |
+| anthropic-claude-plugins-official | plugins | Official Claude Code plugin directory | Discover plugins, review before install | 50340 | Apache-2.0 | studied | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
+| anthropic-claude-quickstarts | agents | Deployable Claude API project foundations | Support and financial analyst agent patterns | 22803 | MIT | studied | [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) |
+| anthropic-claude-code-playground | workflows | DevRel setups, hooks, CLAUDE.md examples | Hook and settings patterns | 1768 | Apache-2.0 | studied | [anthropics/claude-code-playground](https://github.com/anthropics/claude-code-playground) |
+| anthropic-prompt-eng-tutorial | prompts | Nine chapter prompt engineering course | Prompt structure and failure modes | 40907 | none shown, warning | studied | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) |
+
 ## Original playbooks
 
-See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection.
+See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection, campaign measurement loop, agent launch grading, and skill authoring eval.
 
 ## Docs
 
