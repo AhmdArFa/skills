@@ -118,9 +118,21 @@ Studied at Ahmed request. Patterns rewritten in our own words into three origina
 | anthropic-claude-code-playground | workflows | DevRel setups, hooks, CLAUDE.md examples | Hook and settings patterns | 1768 | Apache-2.0 | studied | [anthropics/claude-code-playground](https://github.com/anthropics/claude-code-playground) |
 | anthropic-prompt-eng-tutorial | prompts | Nine chapter prompt engineering course | Prompt structure and failure modes | 40907 | none shown, warning | studied | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) |
 
+## Daily skills learning (2026-12-21 to 2026-12-23)
+
+One new skill studied each day, vetted for stars, activity, license and safety, rewritten as an original playbook in `skills/`, and tested on a small example before adoption. No upstream code or text copied, nothing installed.
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| open-data-contract-standard | data | Versioned data contract standard, schema, quality, roles, SLA | Before building on a dataset someone else can change | 1287 | Apache-2.0 | adopted | [bitol-io/open-data-contract-standard](https://github.com/bitol-io/open-data-contract-standard) |
+| pm-skills | product | Product discovery, assumption mapping, strategy, execution and launch frameworks | Before building, test the riskiest assumption first | 28907 | MIT | adopted | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) |
+| axe-core | design | Accessibility testing engine, WCAG 2.2 rules for HTML interfaces | Before calling any interface done, per screen state | 8068 | MPL-2.0 | adopted | [dequelabs/axe-core](https://github.com/dequelabs/axe-core) |
+
+Original playbooks from these rounds: `skills/data-contract-first/`, `skills/riskiest-assumption-first/`, `skills/accessibility-audit-loop/`. Restricted finds stay catalogued with warnings and are not merged: deanpeters/Product-Manager-Skills is CC BY-NC-SA 4.0, non commercial share alike, studied only.
+
 ## Original playbooks
 
-See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection, campaign measurement loop, agent launch grading, and skill authoring eval.
+See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection, campaign measurement loop, agent launch grading, skill authoring eval, data contract first, riskiest assumption first, and accessibility audit loop.
 
 ## Docs
 

@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-21",
-  "count": 65,
+  "snapshot_date": "2026-12-23",
+  "count": 68,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1105,6 +1105,57 @@
       "pushed": "2026-12-15",
       "description": "Anthropic interactive prompt engineering tutorial",
       "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+      "verified": true
+    },
+    {
+      "category": "data",
+      "description": "Home of the Open Data Contract Standard (ODCS) v3.2.0, a YAML structure for the agreement between a data producer and consumers.",
+      "integration_status": "adopted",
+      "license": "Apache-2.0",
+      "name": "open-data-contract-standard",
+      "purpose": "Versioned data contract standard, schema, quality, roles, SLA",
+      "pushed": null,
+      "repo": "bitol-io/open-data-contract-standard",
+      "safety": "Standard only, nothing installed. Contract files hold no secrets or real rows. Classification supports access control, it does not replace it.",
+      "set": "daily-skills",
+      "snapshot_date": "2026-12-21",
+      "stars": 1287,
+      "url": "https://github.com/bitol-io/open-data-contract-standard",
+      "verified": true,
+      "when_to_use": "Before building queries, dashboards or agent answers on a dataset someone else can change"
+    },
+    {
+      "category": "product",
+      "description": "PM Skills Marketplace, 72 product management skills and 42 workflows across 9 plugins, discovery to launch, by Pawel Huryn.",
+      "integration_status": "adopted",
+      "license": "MIT",
+      "name": "pm-skills",
+      "purpose": "Product discovery, assumption mapping and prioritization, strategy, execution and launch frameworks for agents",
+      "pushed": null,
+      "repo": "phuryn/pm-skills",
+      "safety": "Studied from the public README only, nothing installed and no upstream text copied. Our skill is an original rewrite. Any future install needs a scan of the specific plugin first, and tests or scripts in that repo must not run unreviewed.",
+      "set": "daily-skills",
+      "snapshot_date": "2026-12-22",
+      "stars": 28907,
+      "url": "https://github.com/phuryn/pm-skills",
+      "verified": true,
+      "when_to_use": "Before building or expanding a product, to find and test the riskiest assumption first"
+    },
+    {
+      "name": "axe-core",
+      "repo": "dequelabs/axe-core",
+      "set": "daily-skills",
+      "category": "design",
+      "purpose": "Accessibility testing engine for HTML interfaces, WCAG 2.0, 2.1 and 2.2 rules at A, AA and AAA plus best practices",
+      "when_to_use": "Before calling any interface done, run per screen state inside the existing test setup, then resolve incomplete items by hand",
+      "integration_status": "adopted",
+      "safety": "MPL-2.0, fine as a test dependency in commercial work, modifying its own files carries file level copyleft duties, so run it as a tool and never copy its code into a product. Studied from the public README and license only, nothing installed and no upstream text copied. Our skill is an original rewrite. Installing it in a project needs Ahmed approval for that project. Automated checks find on average about 57 percent of WCAG issues per upstream, so a clean run is a floor, not a certificate.",
+      "snapshot_date": "2026-12-23",
+      "stars": 8068,
+      "license": "MPL-2.0",
+      "pushed": "2026-12-17",
+      "description": "Accessibility engine for automated Web UI testing",
+      "url": "https://github.com/dequelabs/axe-core",
       "verified": true
     }
   ]
