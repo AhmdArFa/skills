@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-23",
-  "count": 68,
+  "snapshot_date": "2026-12-24",
+  "count": 69,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1156,6 +1156,23 @@
       "pushed": "2026-12-17",
       "description": "Accessibility engine for automated Web UI testing",
       "url": "https://github.com/dequelabs/axe-core",
+      "verified": true
+    },
+    {
+      "name": "gitleaks",
+      "repo": "gitleaks/gitleaks",
+      "set": "daily-skills",
+      "category": "security",
+      "purpose": "Secret scanner for git history, working trees, files and stdin, pattern rules plus entropy checks, pre-commit and CI use",
+      "when_to_use": "Before every commit, push, sync, package or handover, scan working tree, full history and files about to leave the machine, redacted output only",
+      "integration_status": "adopted",
+      "safety": "CLI is MIT and free for commercial use. Upstream declares the project feature complete, future releases security patches only, maintainer focus moved to a successor, so pin it and re-evaluate before standardizing long term. The official GitHub Action is a separate product under its own license terms with a license key requirement for organizations, so prefer the MIT CLI directly. Studied from the public README and license only, nothing installed and no upstream text copied. Our skill is an original rewrite. Installing it in a project needs Ahmed approval for that project. A clean scan means no known pattern matched, it never proves no secret exists. A real finding is rotated first, deleting the line never un-leaks history.",
+      "snapshot_date": "2026-12-24",
+      "stars": 32099,
+      "license": "MIT",
+      "pushed": null,
+      "description": "Find secrets with Gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
       "verified": true
     }
   ]
