@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-24",
-  "count": 69,
+  "snapshot_date": "2026-12-25",
+  "count": 70,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1173,6 +1173,23 @@
       "pushed": null,
       "description": "Find secrets with Gitleaks",
       "url": "https://github.com/gitleaks/gitleaks",
+      "verified": true
+    },
+    {
+      "name": "boring-marketing-skills",
+      "repo": "boringmarketer/boring-marketing-skills",
+      "set": "daily-skills",
+      "category": "marketing",
+      "purpose": "32 marketing skills for agents, research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local business pack: Google Business Profile audit against the map pack top three, local SEO plan, reviews",
+      "when_to_use": "When a local business is not showing on Google Maps, before writing its posts, or when deciding which services and towns earn a page, proof of real work first",
+      "integration_status": "adopted",
+      "safety": "MIT, free for commercial use. Young repo, created 2026-11-16 and last pushed 2026-11-17 at check time, so its platform facts are claims to re-verify against Google guidance at use time, not settled truth. It ships scripts and optional paid API keys; none adopted, nothing installed and no upstream text copied. Our skill is an original rewrite: drafts only, owner approves every live profile change, post and review reply, no fake, bought, gated or steered reviews, no city swapped doorway pages, no invented prices, hours, offers, services or towns.",
+      "snapshot_date": "2026-12-25",
+      "stars": 1160,
+      "license": "MIT",
+      "pushed": "2026-11-17",
+      "description": "32 free marketing skills for your AI agent, plus a deep local-business pack. MIT.",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
       "verified": true
     }
   ]

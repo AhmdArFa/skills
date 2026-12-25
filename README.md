@@ -118,7 +118,7 @@ Studied at Ahmed request. Patterns rewritten in our own words into three origina
 | anthropic-claude-code-playground | workflows | DevRel setups, hooks, CLAUDE.md examples | Hook and settings patterns | 1768 | Apache-2.0 | studied | [anthropics/claude-code-playground](https://github.com/anthropics/claude-code-playground) |
 | anthropic-prompt-eng-tutorial | prompts | Nine chapter prompt engineering course | Prompt structure and failure modes | 40907 | none shown, warning | studied | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) |
 
-## Daily skills learning (2026-12-21 to 2026-12-24)
+## Daily skills learning (2026-12-21 to 2026-12-25)
 
 One new skill studied each day, vetted for stars, activity, license and safety, rewritten as an original playbook in `skills/`, and tested on a small example before adoption. No upstream code or text copied, nothing installed.
 
@@ -128,12 +128,13 @@ One new skill studied each day, vetted for stars, activity, license and safety, 
 | pm-skills | product | Product discovery, assumption mapping, strategy, execution and launch frameworks | Before building, test the riskiest assumption first | 28907 | MIT | adopted | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) |
 | axe-core | design | Accessibility testing engine, WCAG 2.2 rules for HTML interfaces | Before calling any interface done, per screen state | 8068 | MPL-2.0 | adopted | [dequelabs/axe-core](https://github.com/dequelabs/axe-core) |
 | gitleaks | security | Secret scanner for git history, working trees, files and stdin | Before every commit, push, package or handover, redacted output only | 32099 | MIT | adopted | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) |
+| boring-marketing-skills | marketing | 32 marketing skills plus a deep local business pack, Google Business Profile audit, local SEO plan, reviews | When a local business is not showing on Google Maps, compare it with the map pack top three and rank fixes by calls | 1160 | MIT | adopted | [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) |
 
-Original playbooks from these rounds: `skills/data-contract-first/`, `skills/riskiest-assumption-first/`, `skills/accessibility-audit-loop/`, `skills/secret-leak-gate/`. Gitleaks caution: the CLI is MIT but upstream declares it feature complete with security patches only, and the official GitHub Action carries separate license terms, so prefer the CLI directly. Restricted finds stay catalogued with warnings and are not merged: deanpeters/Product-Manager-Skills is CC BY-NC-SA 4.0, non commercial share alike, studied only.
+Original playbooks from these rounds: `skills/data-contract-first/`, `skills/riskiest-assumption-first/`, `skills/accessibility-audit-loop/`, `skills/secret-leak-gate/`, `skills/local-business-visibility-loop/`. Boring marketing caution: MIT but a young repo, created 2026-11-16 and last pushed 2026-11-17 at check time, so re-verify its platform facts against Google guidance at use time, and its scripts and optional paid keys are not adopted. Gitleaks caution: the CLI is MIT but upstream declares it feature complete with security patches only, and the official GitHub Action carries separate license terms, so prefer the CLI directly. Restricted finds stay catalogued with warnings and are not merged: deanpeters/Product-Manager-Skills is CC BY-NC-SA 4.0, non commercial share alike, studied only.
 
 ## Original playbooks
 
-See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection, campaign measurement loop, agent launch grading, skill authoring eval, data contract first, riskiest assumption first, accessibility audit loop, and secret leak gate.
+See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection, campaign measurement loop, agent launch grading, skill authoring eval, data contract first, riskiest assumption first, accessibility audit loop, secret leak gate, and local business visibility loop.
 
 ## Docs
 
