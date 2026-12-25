@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-25",
-  "count": 70,
+  "count": 71,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1191,6 +1191,23 @@
       "description": "32 free marketing skills for your AI agent, plus a deep local-business pack. MIT.",
       "url": "https://github.com/boringmarketer/boring-marketing-skills",
       "verified": true
+    },
+    {
+      "name": "documents-assistant",
+      "repo": "original playbook, method from Abdullah Gamal - Tech reel",
+      "set": "daily-skills",
+      "category": "productivity",
+      "purpose": "Summarize a contract, offer, invoice or proposal, extract amounts and dates with sources, list required actions and flag penalties, auto renewal and contradictions",
+      "when_to_use": "When Ahmed sends a document he would otherwise read line by line, after a one time interview on document types, summary language and length, extraction scope and reply drafting",
+      "integration_status": "adopted",
+      "safety": "Original rewrite, no prompt copied from comments or private messages, nothing installed. Passwords, card, ID and bank numbers are never extracted or stored. The assistant reads and extracts, the owner decides, nothing is signed, paid or sent from this skill, reply drafts wait approval. Source reel: https://www.facebook.com/reel/1461015712684360/",
+      "snapshot_date": "2026-12-25",
+      "stars": 0,
+      "license": "original",
+      "pushed": "2026-12-25",
+      "description": "Documents assistant playbook: interview first, read the whole document, extract amounts, dates, actions and alerts with page sources, recompute totals.",
+      "url": "",
+      "verified": false
     }
   ]
 }
