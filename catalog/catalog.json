@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-25",
-  "count": 71,
+  "count": 73,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1208,6 +1208,40 @@
       "description": "Documents assistant playbook: interview first, read the whole document, extract amounts, dates, actions and alerts with page sources, recompute totals.",
       "url": "",
       "verified": false
+    },
+    {
+      "name": "posthog",
+      "repo": "PostHog/posthog",
+      "set": "daily-skills",
+      "category": "product-analytics",
+      "purpose": "Product analytics, funnels, session replay, feature flags, experiments and error tracking in one tool",
+      "when_to_use": "When a shipped product loses users and the drop step must be measured before fixing, STAR first",
+      "integration_status": "adopted",
+      "safety": "Open source, cloud or self host. Free tier read 2026-12-25: 1M events, 5000 recordings, 1M flag requests a month, no card. Identified events cost extra above allowance. No salary figures, customer data or raw questions in events, replay inputs masked, no analytics on a customer system without the customer knowing. No account or key without owner approval.",
+      "snapshot_date": "2026-12-25",
+      "stars": 41775,
+      "license": "NOASSERTION",
+      "pushed": "2026-12-22",
+      "description": "All in one product analytics suite: analytics, replay, flags, experiments, errors, surveys.",
+      "url": "https://github.com/PostHog/posthog",
+      "verified": true
+    },
+    {
+      "name": "firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "set": "daily-skills",
+      "category": "web-extraction",
+      "purpose": "Turn web pages into clean markdown or structured JSON, scrape, crawl, map, search and branding extract",
+      "when_to_use": "Repeated structured extraction of public pages, competitor and branding research, feeding public docs into RAG",
+      "integration_status": "adopted",
+      "safety": "Core AGPL-3.0, self hostable with cloud only features missing. Free tier read 2026-12-25: 1000 credits a month, 1 per page, JSON extraction 4 extra. Public pages only, respect site terms and robots, low volume. Built in search and browser cover ordinary reading, so this is not a default. No key or payment without owner approval.",
+      "snapshot_date": "2026-12-25",
+      "stars": 223972,
+      "license": "AGPL-3.0",
+      "pushed": "2026-12-25",
+      "description": "Web data API for agents: scrape, crawl, map and search returning markdown or JSON.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "verified": true
     }
   ]
 }
