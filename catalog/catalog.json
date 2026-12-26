@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-26",
-  "count": 77,
+  "count": 78,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1310,6 +1310,23 @@
       "description": "Abstention risk coverage playbook: answer only when evidence earns it, measured on synthetic Arabic questions.",
       "url": "",
       "verified": false
+    },
+    {
+      "name": "pandera",
+      "repo": "unionai-oss/pandera",
+      "set": "daily-skills",
+      "category": "data",
+      "purpose": "Dataframe schema validation at pipeline boundaries: columns, types, nullability, allowed values, ranges, uniqueness, cross column rules, lazy all failure reports",
+      "when_to_use": "Before dashboards or agent answers use an extract that can drift, STAR domain extracts, hospital BI files, car parts Sheet imports, OCR output frames",
+      "integration_status": "adopted",
+      "safety": "MIT, checked 2026-12-26, 4576 stars, last pushed 2026-12-25. Still 0.x, imports moved to backend modules such as pandera.pandas, pin the version and review upgrades. Library not installed here, gate logic tested with plain pandas on synthetic data. Failure reports carry rule ids, counts and example keys only, never customer rows. Original playbook in skills/dataframe-schema-gate, no upstream code or text copied.",
+      "snapshot_date": "2026-12-26",
+      "stars": 4576,
+      "license": "MIT",
+      "pushed": "2026-12-25",
+      "description": "Pandera dataframe validation, adopted as the dataframe schema gate playbook.",
+      "url": "https://github.com/unionai-oss/pandera",
+      "verified": true
     }
   ]
 }
