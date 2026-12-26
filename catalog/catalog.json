@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-26",
-  "count": 76,
+  "count": 77,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1293,6 +1293,23 @@
       "description": "Google library for grounded structured extraction from text.",
       "url": "https://github.com/google/langextract",
       "verified": true
+    },
+    {
+      "name": "abstention-risk-coverage",
+      "repo": "original playbook, method from Geifman and El-Yaniv SelectiveNet paper, ICML 2019, arXiv:1901.09192",
+      "set": "daily-skills",
+      "category": "agents",
+      "purpose": "Selective prediction for evidenced answers: coverage and selective risk measured together, threshold calibrated on separate questions, permission and answerability gates above retrieval confidence",
+      "when_to_use": "STAR abstention design and release gates, documents assistant refusals, any agent that must say it does not know instead of inventing",
+      "integration_status": "adopted",
+      "safety": "Original rewrite of a public paper, no code or text copied, nothing installed. Calibration sets use synthetic or approved questions, never customer salary or personal rows. Toy test numbers labeled toy, never quoted as production accuracy. Source: https://ar5iv.labs.arxiv.org/html/1901.09192",
+      "snapshot_date": "2026-12-26",
+      "stars": 0,
+      "license": "original",
+      "pushed": "2026-12-26",
+      "description": "Abstention risk coverage playbook: answer only when evidence earns it, measured on synthetic Arabic questions.",
+      "url": "",
+      "verified": false
     }
   ]
 }
