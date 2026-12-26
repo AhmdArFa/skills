@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-25",
-  "count": 73,
+  "snapshot_date": "2026-12-26",
+  "count": 76,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1241,6 +1241,57 @@
       "pushed": "2026-12-25",
       "description": "Web data API for agents: scrape, crawl, map and search returning markdown or JSON.",
       "url": "https://github.com/firecrawl/firecrawl",
+      "verified": true
+    },
+    {
+      "name": "langgraph",
+      "repo": "langchain-ai/langgraph",
+      "set": "daily-skills",
+      "category": "agents",
+      "purpose": "State machine agent execution with checkpoints, pause for human approval and resume",
+      "when_to_use": "STAR CEO Assistant v2 orchestration and any agent needing approval interrupts and resumable runs",
+      "integration_status": "adopted",
+      "safety": "MIT. Explicit states, permissions checked per node, salary figures never in state exports or traces. Measure eval score, latency and cost before and after framework changes.",
+      "snapshot_date": "2026-12-26",
+      "stars": 46811,
+      "license": "MIT",
+      "pushed": "2026-12-26",
+      "description": "Low level orchestration framework for stateful agents.",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "verified": true
+    },
+    {
+      "name": "langfuse",
+      "repo": "langfuse/langfuse",
+      "set": "daily-skills",
+      "category": "observability",
+      "purpose": "Self hostable LLM observability, traces, costs and eval scores",
+      "when_to_use": "STAR and client agent tracing inside own infrastructure instead of cloud tracing",
+      "integration_status": "adopted",
+      "safety": "Open source, self host first for client work. Redact salary figures, credentials and raw customer questions before logging. Cloud tracing only with explicit client consent.",
+      "snapshot_date": "2026-12-26",
+      "stars": 39062,
+      "license": "NOASSERTION",
+      "pushed": "2026-12-26",
+      "description": "Open source LLM engineering platform for observability and evals.",
+      "url": "https://github.com/langfuse/langfuse",
+      "verified": true
+    },
+    {
+      "name": "langextract",
+      "repo": "google/langextract",
+      "set": "daily-skills",
+      "category": "extraction",
+      "purpose": "Structured extraction from long text with source passage grounding",
+      "when_to_use": "Documents assistant amounts, dates and clauses with exact source passages",
+      "integration_status": "adopted",
+      "safety": "Apache-2.0. Extracted values recomputed and checked, sensitive numbers never stored in summaries, assistant reads and owner decides.",
+      "snapshot_date": "2026-12-26",
+      "stars": 39783,
+      "license": "Apache-2.0",
+      "pushed": "2026-12-23",
+      "description": "Google library for grounded structured extraction from text.",
+      "url": "https://github.com/google/langextract",
       "verified": true
     }
   ]
