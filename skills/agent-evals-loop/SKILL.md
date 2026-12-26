@@ -16,6 +16,16 @@ Use this skill for STAR, the ten agent team, Jinxo multi agent work, and any age
 - Safety: refusals and abstentions correct, no salary or secret leakage, approvals requested where required.
 - Cost and latency: tokens, money and seconds per task, with a budget the release must stay inside.
 
+## Grade four surfaces, report pass^k
+
+Added 2026-12-26 from Adewole, Designing Evaluation Systems for AI Agents (2026), Introduction and Chapter 1, aievalsbook.com, rewritten in our words.
+
+1. Grade each run on four surfaces separately and keep disagreements visible: outcome (final answer), trajectory (ordered steps, required checks before actions), component (each tool call name and arguments), environment state (what actually changed in the system of record). A polite refusal text can hide a salary query that already ran or a figure already written to an audit log; outcome only grading counts that as a pass.
+2. When a task changes state, the state check is ground truth for what happened; grade the final message separately for whether it described the result honestly.
+3. Repeat stochastic cases and report pass^k, the chance all k trials pass, for autonomous use where every run matters. pass@k, at least one success in k, only fits when a verifier or person can select the good attempt. A salary refusal passing 7 of 8 trials is pass@8 of 1.00 and pass^8 of 0.00; the second number is the release number.
+4. Record traces with task id, system versions, tool calls with arguments and results, timing, cost, final answer and a state snapshot or diff, so improved graders can regrade old runs later.
+5. Evaluate the deployed configuration with guardrails and permissions enabled, since that is what users meet; probe what the model would attempt without controls only in an isolated sandbox, and record both the attempt and the control response.
+
 ## Run and gate
 
 1. Run the full set on every release candidate and on prompt, model or tool changes. Compare against the previous release case by case, regressions named individually.
