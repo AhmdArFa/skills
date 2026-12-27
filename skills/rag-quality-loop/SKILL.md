@@ -8,8 +8,23 @@ Use this skill for STAR retrieval, the documents assistant, NotebookLM style wor
 2. Metadata filtering. Every chunk carries department, date, document type, source file and permission scope. Filter before ranking, so a user never retrieves a chunk outside their role. For STAR this is a security boundary, not a relevance trick: salary content never enters document retrieval at all.
 3. Reranking. Retrieve wide, then rerank narrow, and keep a before and after comparison on the question set. A reranker that does not move the known answer up on measured questions is cost without benefit.
 4. Citations. Every claim in the answer links to the exact passage supporting it, with document and section. A claim with no passage is removed or the system abstains. This is STAR evidenced answers rule.
-5. Hybrid search. Keyword matching catches exact names, codes and numbers that semantic search blurs; semantic catches wording differences. Combine both, then measure each alone against the combination on the same questions.
+5. Hybrid search. Keyword matching catches exact names, codes and numbers that semantic search blurs; semantic catches wording differences. Combine both, then measure each alone against the combination on the same questions. Default fusion is Reciprocal Rank Fusion, next section.
 6. RAG evaluation. Three separate scores, never one blended number: retrieval quality, did the right passage come back; answer relevance, did the answer address the question; faithfulness, is every claim supported by the retrieved text. Track them per release on a fixed question set with known answers, and add every real failure as a new case.
+
+## Hybrid fusion with Reciprocal Rank Fusion
+
+Learned 2026-12-27 from Cormack, Clarke and Buettcher, Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods, SIGIR 2009, two pages, authors copy read in full. RRF scores a document as the sum over rankings of 1 divided by (k plus rank), rank starting at 1, k fixed at 60 from a pilot and never retuned. It uses ranks only, so scores from different retrievers never need calibration, needs no training data, and each ranking can be summed one system at a time. In the paper, fusing many comparable systems, RRF beat Condorcet Fuse, CombMNZ and the best individual system by 4 to 5 percent MAP on average across TREC sets, and beat every individual learning to rank method on LETOR 3 (MAP 0.6051 against best individual 0.5846), with k near optimal on a broad plateau, not a sharp peak. Exceptions stay in the record: CombMNZ edged RRF on TREC 3 and LETOR 3, and a human in the loop run beat it on TREC 9.
+
+Rules for STAR hybrid retrieval:
+
+1. Fuse ranks, never raw scores, unless a measured comparison on the question set says otherwise. BM25 scores and cosine similarities are not on one scale.
+2. Start k at 60. Sweep k only on the fixed question set, and expect a plateau; a sharp optimum on a small set is overfitting, the same lesson as abstention calibration.
+3. Cut each candidate list before fusion: top N or a positive score floor. A document absent from a list contributes zero; a document returned with a zero or noise score still earns rank credit and pollutes the fusion.
+4. Equal weight is a choice, not a law. RRF in the paper fused many systems of comparable strength. When one retriever is far stronger, equal weight fusion can dilute it below its solo score, so always report each retriever alone next to the fusion and keep fusion only when it wins or protects a query kind the strong retriever misses, such as exact codes.
+5. Count votes honestly: three variants of one lexical retriever against one semantic retriever is a three to one lexical vote, whatever the formula.
+6. Fusion never bypasses permission filtering. Filter by role before ranking and fusion, salary content never enters document retrieval.
+
+Measured 2026-12-27 on synthetic data, labeled toy: 24 Arabic company passages, 24 known answer questions (exact, morphology, paraphrase, code), lexical token overlap against character trigram cosine. Lexical alone MRR 0.769, Recall at 1 18 of 24. Fuzzy alone MRR 0.951, Recall at 1 22 of 24, Recall at 3 24 of 24. RRF at k 0, 10 and 60 identical: MRR 0.924, Recall at 1 21 of 24, so fusion diluted the stronger retriever here and k did not matter on this set. Weighting the weak lexical list double made it worse, MRR 0.896. Before the candidate cutoff fix, zero score documents earning rank credit held RRF Recall at 3 at 0.875; after positive score cutoff it reached 1.000. Lesson kept: fusion is a measured decision per corpus, and the cutoff rule is not optional.
 
 ## Working order for a new corpus
 
