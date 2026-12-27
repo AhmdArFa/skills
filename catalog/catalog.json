@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-27",
- "count": 79,
+ "count": 80,
  "entries": [
   {
    "name": "awesome-design-md",
@@ -1344,6 +1344,23 @@
    "description": "CSS 3D tilt first, lazy Three.js only for real scenes, GSAP ScrollTrigger, accessibility fallback.",
    "url": "",
    "verified": false
+  },
+  {
+   "name": "growthbook-skills",
+   "repo": "growthbook/skills",
+   "set": "daily-skills",
+   "category": "product",
+   "purpose": "Official GrowthBook agent skills for the feature flag and experiment lifecycle: draft review publish flag changes, ship disabled, targeting, ramp with guardrail monitoring, staleness audit and two step cleanup",
+   "when_to_use": "Before releasing a risky STAR v2 capability, a ten agent team client feature, a car parts PWA update or a smart clothing design to real users, ship dark and ramp in metric gated rings with a tested kill switch",
+   "integration_status": "adopted",
+   "safety": "MIT, checked 2026-12-27, 33 stars, created 2026-03-24, last commit 2026-12-03. Young repo with rolling updates and no version tags, re-verify before real adoption. Upstream workflows call the GrowthBook REST API with a personal access token through a bundled helper, nothing installed here and no token created, method rewritten vendor neutral as skills/feature-flag-rollout-gate, no upstream code or text copied. A flag is release control, never authorization: STAR salary and permission gates stay in code and fail closed regardless of flag state. Production toggles need a named approver and a logged draft diff.",
+   "snapshot_date": "2026-12-27",
+   "stars": 33,
+   "license": "MIT",
+   "pushed": "2026-12-03",
+   "description": "Agent Skills for GrowthBook, adopted as the feature flag rollout gate playbook.",
+   "url": "https://github.com/growthbook/skills",
+   "verified": true
   }
  ]
 }
