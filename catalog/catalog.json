@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-28",
- "count": 96,
+ "count": 97,
  "entries": [
   {
    "name": "awesome-design-md",
@@ -1627,6 +1627,23 @@
    "safety": "Estimate seconds per frame before committing, preview quarter resolution, inspect start middle end frames, Arabic text flat and readable, never claim ray traced when reflection is faked.",
    "license": "original",
    "description": "khaam.hq twelve techniques list from Ahmed screenshot vetted 2026-12-28, rewritten as render-3d-techniques playbook with local sample reel render.",
+   "set": "learned",
+   "snapshot_date": "2026-12-28",
+   "stars": 0,
+   "pushed": "2026-12-28",
+   "url": "",
+   "verified": false
+  },
+  {
+   "name": "authorization-matrix-gate",
+   "repo": "original playbook",
+   "category": "security",
+   "purpose": "Authorization as an enumerable matrix of subjects, resources, actions and channels with a hand written allow list, deny by default, server side object level checks on every request, safe failure, decision logging without payloads, and exhaustive negative tests with planted flaw classes",
+   "when_to_use": "STAR salary access, any client system with accounts or API keys, car parts prices behind a login, and ten agent team deliverables touching customer data",
+   "integration_status": "adopted",
+   "safety": "Method from OWASP Authorization Cheat Sheet read in full 2026-12-28, source license CC BY-SA 4.0, playbook rewritten in our own words with attribution, no cheat sheet text copied. Synthetic matrix test only, 360 combinations, proves the method not any live system. Automated matrix tests do not replace a dedicated security test before a client pilot.",
+   "license": "original playbook, source CC BY-SA 4.0",
+   "description": "OWASP Authorization Cheat Sheet distilled 2026-12-28 as authorization-matrix-gate playbook, applied to a synthetic STAR shaped matrix: 12 expected allows, 348 denies, planted broken policy caught with 78 false allows.",
    "set": "learned",
    "snapshot_date": "2026-12-28",
    "stars": 0,
