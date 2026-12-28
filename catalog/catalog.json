@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-28",
-  "count": 99,
+  "count": 100,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1678,6 +1678,23 @@
       "safety": "General wellbeing only, no medical or psychological treatment claims, no ebook or course purchase before seven days of measured adherence.",
       "license": "original playbook",
       "description": "Threads carousel by mh_psychology.ar vetted 2026-12-28: body mind spirit time emotions gradual progress frame kept, perfectionism and ebook funnel rejected, one tiny action per domain.",
+      "set": "learned",
+      "snapshot_date": "2026-12-28",
+      "stars": 0,
+      "pushed": "2026-12-28",
+      "url": "",
+      "verified": false
+    },
+    {
+      "name": "free-tier-replacement-gate",
+      "repo": "original playbook",
+      "category": "research",
+      "purpose": "Vet claimed free replacements for paid AI tools before depending on them",
+      "when_to_use": "Any carousel or post claiming free tools replace paid subscriptions",
+      "integration_status": "adopted",
+      "safety": "No keyword comments for DM links, no signup or payment from a carousel, private or customer data never enters a free third party tool without recorded consent.",
+      "license": "original playbook",
+      "description": "HandlyTech carousel DhC7AnlKepz vetted 2026-12-28: 15 claimed, 8 shown, free tiers are trials with quota, rights and data limits, five checks before adoption.",
       "set": "learned",
       "snapshot_date": "2026-12-28",
       "stars": 0,
