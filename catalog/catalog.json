@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-28",
-  "count": 100,
+  "count": 101,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1701,6 +1701,23 @@
       "pushed": "2026-12-28",
       "url": "",
       "verified": false
+    },
+    {
+      "name": "whisperx",
+      "repo": "m-bain/whisperX",
+      "set": "learned",
+      "category": "video",
+      "purpose": "Word level caption timing by forced alignment after transcription",
+      "when_to_use": "Reels and clipping captions, narration sync, transcripts needing word timing",
+      "integration_status": "adopted",
+      "safety": "BSD-2-Clause checked 2026-12-28, 27224 stars. Nothing installed, no model downloaded. Arabic needs a suitable alignment model tested for coverage first, numbers and symbols often get no timing and stay flagged estimated, diarization needs a gated model token and recording consent. Client audio stays local, never uploaded to a free transcription service. Method rewritten as skills/caption-alignment-gate.",
+      "snapshot_date": "2026-12-28",
+      "stars": 27224,
+      "license": "BSD-2-Clause",
+      "pushed": "2026-11",
+      "description": "Forced alignment caption timing vetted 2026-12-28, adopted as the caption alignment gate playbook, tested synthetic: 90 percent coverage with the unaligned number flagged, broken sentence timed fixture caught on reading speed, length, duration and overlap.",
+      "url": "https://github.com/m-bain/whisperX",
+      "verified": true
     }
   ]
 }
