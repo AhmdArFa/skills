@@ -160,9 +160,19 @@ Ahmed approved learning the seven Muse additions from a StapX reel. Each was vet
 Original playbooks: `skills/design-system-gate/`, `skills/adaptive-extraction-gate/`, `skills/video-prompt-frame-gate/`, `skills/expert-framework-distillation/`, `skills/smallest-complete-change/`. Rejected parts: Scrapling stealth and anti bot bypass, Parallel adoption because existing search covers it and queries would leave the machine, Concat installation because AGPL beta unsigned builds duplicate the ffmpeg path, UI premium assets under separate terms, nuwa impersonation of any person.
 
 
+## AgentPhone reel (2026-12-28)
+
+Ahmed sent the AgentPhone reel and ordered handling it. Vetted at source: skills and MCP repos declare MIT, hosted service proprietary, numbers US and Canada 3 USD monthly and UK 6 USD, no Egyptian number, voice 0.13 USD per minute webhook or 0.22 hosted, SMS 0.02, recording 5 USD monthly, 5 USD starting credit then card auto recharge, US texting needs 10DLC about 25 USD once. Vendor claims SOC 2 Type II and no training on customer data, data processed in US and other countries, metadata up to 24 months. Nothing installed, no signup, no card, no number, no call, no comment posted.
+
+| Name | Category | Purpose | When to use | Stars | License | Status | Upstream |
+|---|---|---|---|---:|---|---|---|
+| agentphone | voice-agents | Phone numbers, calls and SMS for AI agents | Approval callback after identity, consent, cost cap and data path gate | 1125 | MIT declared, service proprietary | studied | [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) |
+
+Original playbook: `skills/voice-agent-phone-gate/`. STAR application is an approval callback connector with local model over webhook, never salary by voice, Egyptian number through local provider or SIP evaluation before any client pilot.
+
 ## Original playbooks
 
-See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection, campaign measurement loop, agent launch grading, skill authoring eval, data contract first, riskiest assumption first, accessibility audit loop, secret leak gate, local business visibility loop, documents assistant, product analytics loop, RAG quality loop, company brain map, software engineer 2026, Lang tools map, prompt cache and injection, agent evals loop, AI model types, agentic engineering, LLM cost control, agent observability, agent pattern selection, abstention risk coverage, dataframe schema gate, feature flag rollout gate, design system gate, adaptive extraction gate, video prompt frame gate, expert framework distillation, and smallest complete change.
+See `skills/` for original SKILL.md playbooks: designer, video editor, 3D artist, researcher, project manager, reviewer, accountant, hands, supervisor, remote, product launch, Arabic content, security review, and skill selection, campaign measurement loop, agent launch grading, skill authoring eval, data contract first, riskiest assumption first, accessibility audit loop, secret leak gate, local business visibility loop, documents assistant, product analytics loop, RAG quality loop, company brain map, software engineer 2026, Lang tools map, prompt cache and injection, agent evals loop, AI model types, agentic engineering, LLM cost control, agent observability, agent pattern selection, abstention risk coverage, dataframe schema gate, feature flag rollout gate, voice agent phone gate, design system gate, adaptive extraction gate, video prompt frame gate, expert framework distillation, and smallest complete change.
 
 ## Docs
 
