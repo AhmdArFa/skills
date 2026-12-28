@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-28",
-  "count": 98,
+  "count": 99,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1661,6 +1661,23 @@
       "safety": "Carousel claims treated as leads only. No keyword comment, no DM links, no installs. Official repos only, model weights licence checked separately, voice cloning only with consent and rights.",
       "license": "original playbook",
       "description": "HandlyTech Arabic carousel of 15 open source AI replacements vetted 2026-12-28: tools mostly real, equivalence and 257 USD saving not proven, hardware and time are the price. Shortlist Stirling PDF, Buzz, Upscayl to test on real work.",
+      "set": "learned",
+      "snapshot_date": "2026-12-28",
+      "stars": 0,
+      "pushed": "2026-12-28",
+      "url": "",
+      "verified": false
+    },
+    {
+      "name": "six-domain-habit-loop",
+      "repo": "original playbook",
+      "category": "personal-systems",
+      "purpose": "Turn six domain self improvement posts into one tiny seven day scorecard with measurable adherence",
+      "when_to_use": "Habit, focus or self improvement content Ahmed sends, and weekly personal review",
+      "integration_status": "adopted",
+      "safety": "General wellbeing only, no medical or psychological treatment claims, no ebook or course purchase before seven days of measured adherence.",
+      "license": "original playbook",
+      "description": "Threads carousel by mh_psychology.ar vetted 2026-12-28: body mind spirit time emotions gradual progress frame kept, perfectionism and ebook funnel rejected, one tiny action per domain.",
       "set": "learned",
       "snapshot_date": "2026-12-28",
       "stars": 0,
