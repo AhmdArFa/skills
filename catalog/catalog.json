@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-29",
-  "count": 102,
+  "count": 103,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1735,6 +1735,23 @@
       "description": "dbt snapshots documentation distilled 2026-12-29 as point-in-time-history-gate, applied to synthetic STAR shaped history: naive current join wrong on total payroll 6 of 12 months and department split 8 of 12, integrity checker 0 findings clean and 6 on planted faults.",
       "url": "",
       "verified": false
+    },
+    {
+      "name": "osv-scanner",
+      "repo": "google/osv-scanner",
+      "set": "learned",
+      "category": "security",
+      "purpose": "Dependency vulnerability scanning of pinned lockfiles, SBOMs, containers and OS packages against the OSV advisory database, triaged by severity and reachability",
+      "when_to_use": "Before shipping or handing over STAR, car parts PWA, ten agent team client builds, and on a schedule after release because new advisories land on old code",
+      "integration_status": "adopted",
+      "safety": "Apache-2.0 checked 2026-12-29, 11903 stars, commits 2026-12-28 and 2026-12-29. Nothing installed, no upstream code or text copied. Scanning sends package names and versions to the advisory database, so check client NDA before scanning a client inventory against a public service. Installing the scanner or adding it to CI needs Ahmed approval per project. Method rewritten as skills/dependency-vulnerability-gate.",
+      "snapshot_date": "2026-12-29",
+      "stars": 11903,
+      "license": "Apache-2.0",
+      "pushed": "2026-12-29",
+      "description": "OSV-Scanner vetted 2026-12-29, adopted as the dependency vulnerability gate playbook, tested synthetic: clean set 0 blocks, broken set reachable 9.8 and expired-ignore 8.1 both block, invalid ignore flagged.",
+      "url": "https://github.com/google/osv-scanner",
+      "verified": true
     }
   ]
 }
