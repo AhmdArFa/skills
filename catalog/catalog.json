@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-28",
-  "count": 101,
+  "snapshot_date": "2026-12-29",
+  "count": 102,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1718,6 +1718,23 @@
       "description": "Forced alignment caption timing vetted 2026-12-28, adopted as the caption alignment gate playbook, tested synthetic: 90 percent coverage with the unaligned number flagged, broken sentence timed fixture caught on reading speed, length, duration and overlap.",
       "url": "https://github.com/m-bain/whisperX",
       "verified": true
+    },
+    {
+      "name": "point-in-time-history-gate",
+      "repo": "original playbook",
+      "set": "learned",
+      "category": "data",
+      "purpose": "Versioned history with half-open validity intervals over mutable tables, as-of range joins instead of current row joins, valid time separated from available time, explicit hard delete handling, and interval integrity checks",
+      "when_to_use": "STAR headcount and payroll as of a past date, hospital BI monthly trends, car parts price and stock history, any report comparing months from a table that overwrites",
+      "integration_status": "adopted",
+      "safety": "Method from official dbt snapshots documentation read in full 2026-12-29, playbook rewritten in our own words, no upstream text or code copied, nothing installed. Synthetic test only, proves the method not any live system. Salary history stays CEO only. Snapshot history cannot be rebuilt after missed runs, protect it like an original.",
+      "snapshot_date": "2026-12-29",
+      "stars": 0,
+      "license": "original playbook, source dbt documentation",
+      "pushed": "2026-12-29",
+      "description": "dbt snapshots documentation distilled 2026-12-29 as point-in-time-history-gate, applied to synthetic STAR shaped history: naive current join wrong on total payroll 6 of 12 months and department split 8 of 12, integrity checker 0 findings clean and 6 on planted faults.",
+      "url": "",
+      "verified": false
     }
   ]
 }
