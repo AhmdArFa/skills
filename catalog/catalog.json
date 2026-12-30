@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-29",
-  "count": 103,
+  "snapshot_date": "2026-12-30",
+  "count": 104,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1752,6 +1752,23 @@
       "description": "OSV-Scanner vetted 2026-12-29, adopted as the dependency vulnerability gate playbook, tested synthetic: clean set 0 blocks, broken set reachable 9.8 and expired-ignore 8.1 both block, invalid ignore flagged.",
       "url": "https://github.com/google/osv-scanner",
       "verified": true
+    },
+    {
+      "name": "price-ending-evidence-gate",
+      "repo": "original playbook",
+      "set": "learned",
+      "category": "marketing",
+      "purpose": "Price presentation by evidence: just-below endings only earn anything in side by side comparison, near zero for a single offer, honest reference prices and discount arithmetic, bundle per unit ladder check, sample size honesty before price tests",
+      "when_to_use": "Setting or presenting any price: service packages, shop offers, B2B pilot pricing, client proposals, package ladders shown side by side",
+      "integration_status": "adopted",
+      "safety": "Sources read in full 2026-12-30: Troll et al. 2024 meta-analysis DOI 10.1002/jcpy.1353, open access CC BY-NC-ND, facts cited with attribution and playbook written in our own words, no text copied or adapted. Fenneman et al. 2022 PLOS ONE, CC BY. Classic paid papers not read and not claimed. Synthetic checker plus one real price list fixture, no live price changed. Never invent reference prices or discounts.",
+      "snapshot_date": "2026-12-30",
+      "stars": 0,
+      "license": "original playbook, sources CC BY-NC-ND and CC BY cited",
+      "pushed": "2026-12-30",
+      "description": "Price ending evidence gate distilled 2026-12-30: meta-analysis purchase g=0.13 shrinking to g=-0.01 after bias correction, between-subject g=0.02 versus within-subject g=0.34, null preregistered experiment. Checker: clean offer 0 findings, broken offer 4 findings, real package ladder flagged per unit 500, 600, 550, 500 against monotonic Gulf ladder.",
+      "url": "",
+      "verified": false
     }
   ]
 }
