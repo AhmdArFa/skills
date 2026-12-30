@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-30",
-  "count": 104,
+  "count": 105,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1769,6 +1769,23 @@
       "description": "Price ending evidence gate distilled 2026-12-30: meta-analysis purchase g=0.13 shrinking to g=-0.01 after bias correction, between-subject g=0.02 versus within-subject g=0.34, null preregistered experiment. Checker: clean offer 0 findings, broken offer 4 findings, real package ladder flagged per unit 500, 600, 550, 500 against monotonic Gulf ladder.",
       "url": "",
       "verified": false
+    },
+    {
+      "name": "idempotent-action-gate",
+      "repo": "ietf-wg-httpapi/idempotency",
+      "set": "learned",
+      "category": "agents",
+      "purpose": "Idempotency key gate for side effecting agent actions: claim before execute, composite scope, payload fingerprint bound to approval, replay duplicates, conflict on changed payload, reconcile unknown outcomes instead of retrying",
+      "when_to_use": "Before any agent send, application, publish, charge or approval that may be retried after a timeout, crash, replan or duplicate scheduled run",
+      "integration_status": "adopted",
+      "safety": "Sources read 2026-12-30: IETF draft-ietf-httpapi-idempotency-key-header-08 is a work in progress expiring 2027-04-25, not an RFC, repo license NOASSERTION, facts cited and playbook written in our own words, no text copied. Stripe official idempotency documentation. frogscooper/once vetted at 0 stars MIT and not adopted, too young for side effect trust. Nothing installed. Keys must be high entropy, never personal data, scoped per tenant, and unknown outcomes reconciled, never retried under a new key.",
+      "snapshot_date": "2026-12-30",
+      "stars": 26,
+      "license": "NOASSERTION, IETF draft work in progress",
+      "pushed": "2026-12-14",
+      "description": "Idempotent action gate distilled 2026-12-30 from the IETF Idempotency-Key draft and Stripe documentation. Synthetic ledger test: duplicate retry replayed, changed payload conflicted, other tenant scoped separately, unknown outcome blocked, definite failure released, 50 concurrent threads produced 1 execution and 49 replays.",
+      "url": "https://github.com/ietf-wg-httpapi/idempotency",
+      "verified": true
     }
   ]
 }
