@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-30",
-  "count": 105,
+  "snapshot_date": "2026-12-31",
+  "count": 106,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1786,6 +1786,23 @@
       "description": "Idempotent action gate distilled 2026-12-30 from the IETF Idempotency-Key draft and Stripe documentation. Synthetic ledger test: duplicate retry replayed, changed payload conflicted, other tenant scoped separately, unknown outcome blocked, definite failure released, 50 concurrent threads produced 1 execution and 49 replays.",
       "url": "https://github.com/ietf-wg-httpapi/idempotency",
       "verified": true
+    },
+    {
+      "name": "paid-pilot-screening-gate",
+      "repo": "original playbook",
+      "set": "learned",
+      "category": "product",
+      "purpose": "Free trial versus paid pilot by evidence: offer price screens in high use buyers through willingness to pay, paying more does not cause use, capacity decides, report use among buyers and active per outreach, objective use measurement",
+      "when_to_use": "Setting pilot or trial pricing for B2B software, service trials, small business offers, package tiers, any charge something so they take it seriously decision",
+      "integration_status": "adopted",
+      "safety": "Source read in full 2026-12-31: Ashraf Berry and Shapiro HBS Working Paper 07-034, copyright the authors, facts cited with attribution, playbook in our own words, no text copied. Published AER 2010 version paywalled, not read, not claimed. Synthetic simulation only, no live price changed, no surprise discounts or fake anchors in real sales.",
+      "snapshot_date": "2026-12-31",
+      "stars": 0,
+      "license": "original playbook, source cited",
+      "pushed": "2026-12-31",
+      "description": "Paid pilot screening gate distilled 2026-12-31: field experiment screening 3 to 4 percentage points more use per 100 Kw offer price, no sunk cost effect, willingness to pay beats demographics. Simulation: use among buyers 0.653 to 0.980 as offer rises while active per 1000 outreach falls 654 to 201, capacity decides.",
+      "url": "",
+      "verified": false
     }
   ]
 }
