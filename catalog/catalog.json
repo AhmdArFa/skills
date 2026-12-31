@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-31",
-  "count": 106,
+  "count": 107,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1803,6 +1803,23 @@
       "description": "Paid pilot screening gate distilled 2026-12-31: field experiment screening 3 to 4 percentage points more use per 100 Kw offer price, no sunk cost effect, willingness to pay beats demographics. Simulation: use among buyers 0.653 to 0.980 as offer rises while active per 1000 outreach falls 654 to 201, capacity decides.",
       "url": "",
       "verified": false
+    },
+    {
+      "name": "join-fanout-gate",
+      "repo": "dbt-labs/dbt-utils",
+      "set": "learned",
+      "category": "data",
+      "purpose": "Prove a join did not multiply or drop measures: declare grain and cardinality, prove lookup uniqueness including composite keys, count orphans and null keys, reconcile rows, distinct keys and control totals, aggregate the many side before joining",
+      "when_to_use": "Any SQL or pandas join feeding a count or sum someone acts on: STAR headcount, payroll and expenses by department, hospital BI, Power BI relationships, car parts catalog to stock",
+      "integration_status": "adopted",
+      "safety": "dbt-utils and dbt-core studied at source 2026-12-31, Apache-2.0, method rewritten in our own words, nothing installed, no code copied. Synthetic fixture only, no client data. Row count equality alone is not proof, totals must reconcile.",
+      "snapshot_date": "2026-12-31",
+      "stars": 1851,
+      "license": "Apache-2.0",
+      "pushed": "2026-12-17",
+      "description": "Join fanout gate distilled 2026-12-31 from dbt generic tests and dbt-utils unique_combination_of_columns, equal_rowcount, cardinality_equality, relationships_where. Synthetic test: broken lookup kept 6 rows while salary moved 57000 to 64000, naive allowance join overstated salary to 59000, pre-aggregate pattern exact.",
+      "url": "https://github.com/dbt-labs/dbt-utils",
+      "verified": true
     }
   ]
 }
