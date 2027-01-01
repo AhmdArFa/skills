@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2027-01-01",
-  "count": 108,
+  "count": 109,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1837,6 +1837,23 @@
       "description": "QAOA optimization gate distilled 2027-01-01. Exact statevector test: ring C8 F 6.0000/6.6667/7.0000 at p=1/2/3 matching n(2p+1)/(2p+2), cube Q3 p=1 ratio 0.6925 on the paper bound, Petersen ratios 0.8656/0.9254/0.9770, classical local search found every optimum instantly, 2 percent toy readout flips cut sampled mean 11.100 to 10.815.",
       "url": null,
       "verified": false
+    },
+    {
+      "name": "activation-first-value-gate",
+      "repo": "coreyhaines31/marketingskills",
+      "set": "learned",
+      "category": "product",
+      "purpose": "Prove a first session reached real value: activation defined as a value action on the user's own work, early window separated from the retention outcome window, mature cohorts only, all eligible denominator, minimum path inventory and removal, no tour by default",
+      "when_to_use": "STAR pilot first session, ten agent team client onboarding, car parts QR first lookup, any signup trial demo or handover where activation is claimed",
+      "integration_status": "adopted",
+      "safety": "coreyhaines31/marketingskills onboarding skill studied at source 2027-01-01, MIT, method rewritten in our own words, nothing installed, no text copied. Upstream abandonment percentages carry no source there and are not repeated. Demo data, login, and tour completion never count as activation, security steps are never removed as friction.",
+      "snapshot_date": "2027-01-01",
+      "stars": 70549,
+      "license": "MIT",
+      "pushed": "2026-12-29",
+      "description": "Activation first value gate distilled 2027-01-01. Synthetic test: mature cohort 1000, activation 0.400, retention 0.700 with early action vs 0.300 without, overall 0.460; leakage definition gave retention 1.000, activated only denominator overstated 0.700 vs 0.460, immature cohort read 0.150 and 0.000; step inventory cut 9 to 4.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "verified": true
     }
   ]
 }

@@ -1,0 +1,39 @@
+# Activation First Value Gate: Prove the First Session Reached Real Value
+
+Use this skill whenever Ahmed work has a first session that must convince: a STAR pilot CEO opening the product for the first time, a ten agent team client receiving a first deliverable, a car parts QR scan by a warehouse worker, any signup, trial, demo, or handover where "they tried it" is claimed. It distills the onboarding and activation skill of coreyhaines31/marketingskills, studied at source on 2027-01-01, rewritten in our own words, nothing installed, no text copied. The upstream abandonment percentages in its reference file carry no source there, so they are not repeated here as facts.
+
+## The failure this gate exists for
+
+Teams call a user activated when they logged in, finished a tour, or saw demo data, then wonder why nobody returns. The opposite failure is just as common: activation is defined by a later return, which makes activated users look perfectly retained by construction, and the team optimizes a tautology. A third failure quietly poisons every report: recent signups who have not had time to activate or retain yet are counted as failures, so this week always looks worse than last month.
+
+Measured on synthetic counts, 2027-01-01: a mature cohort of 1,000, early value action in days 0 to 7 for 400, week 4 return 280 of those 400 (0.700) against 180 of the other 600 (0.300), overall retention 0.460. Define activation as the week 4 return itself and retention of the activated becomes 1.000, pure leakage. Quote retention among the activated only and 0.700 replaces the honest 0.460. Count a 3 day old cohort now and activation reads 0.150 with retention 0.000, which is not churn, it is a window that has not opened yet.
+
+## The gate, before calling anyone activated
+
+1. Name the activation event as a value action on the user's own real work, never a proxy. Login is not value. Tour completion is not value. Viewing demo data is not value, and in STAR it is doubly disqualified because answers must come from live client data. For a STAR pilot the candidate event is the CEO asking one real question and receiving a correct answer with its source shown. For the ten agent team it is the client using a first deliverable in a real decision, not receiving a file.
+2. Separate the windows in writing. Time zero is signup, handover, or first login, stated explicitly. The activation window is early and bounded, the retention or conversion outcome sits in a later window that does not overlap it. An action inside the outcome window can never be the predictor of that outcome.
+3. Only mature cohorts judge the definition. Every member of the denominator must have had full time to activate and to retain. Recent cohorts are reported separately as not yet observable, never folded in as zeros, and the denominator is all eligible signups, not only those who activated.
+4. Treat the early action as a hypothesis, not a cause. Users who reach value early may simply be the motivated ones. Report counts and segment by source and customer type, confirm the definition on a later mature cohort, and only an intervention test, for example a shorter first path offered to one group, can show that pushing activation causes retention. Correlation chooses what to test, it does not settle it.
+5. Build the minimum path to that event by inventory, removal, reconstruction. List every step between time zero and the activation event, screens, fields, permissions, empty states, honestly. For each step ask whether it must happen before first value. Default is defer, prefill from known data, or make skippable. Rebuild with only survivors, value first. In the synthetic STAR shaped inventory, 9 steps cut to 4: login, confirm the data source, pick one real question, see the evidenced answer. Profile forms, a 9 slide tour, team invites, advanced settings, and bulk document upload all wait. Security steps never count as removable friction: STAR login is never prefilled and the salary gate is never loosened to speed up a first session.
+6. One goal for the first session, doing over showing. Default to no automatic tour. An actionable empty state with one clear next action and, where several setup steps are truly required, a short checklist of 3 to 7 items ordered by value, progress marked from completed product actions, dismissible, beats overlays. Add a tour only when session evidence names a concrete obstacle and a test shows the tour raises activation without harming later retention. Tour completion itself is never the metric.
+7. Define stalled before launch and answer it with help, not pressure. Stalled means a stated number of days without the activation event or with setup incomplete. The response ladder is a reminder naming the one next action, resume where they left off, and a human touch for high value accounts. For STAR pilots the human touch is the product, a guided first question on the client's own data.
+8. Report four numbers by cohort and source: activation rate over all eligible, time to activation, steps to activation, and later retention or conversion. A funnel with the biggest drop named decides the next fix. If activation is undefined or rests on an immature cohort, fix the definition before recommending any flow change.
+
+## Measured application, 2027-01-01
+
+Synthetic fixture, invented counts only, saved at hidden_files/2027-01-01-activation/test_activation_gate.py in the goal workspace. Mature cohort 1,000: activation rate 0.400, retention 0.700 with the early action against 0.300 without, overall 0.460. Leakage definition produced retention 1.000 by construction. Activated only denominator overstated retention as 0.700 against 0.460. Immature cohort counted early read activation 0.150 and retention 0.000. Definition checker: clean definition 0 findings, broken definition 4 findings, event not value, overlapping windows, immature cohort counted, denominator not all eligible. Step inventory cut 9 steps to a 4 step minimum path. All assertions passed.
+
+## Apply it to Ahmed work
+
+- STAR: the pilot first session is designed backwards from one evidenced correct answer on the client's live data. Demo data, a feature tour, and a long setup wizard are not activation. Measure time from first login to that answer, and whether the CEO returns with a second real question in the following weeks. The paid pilot gate decides who gets in, this gate decides whether the first session proved value.
+- Ten agent team: a client is activated when a first deliverable is used, not sent. Onboarding checklist items are real actions by the client, for example approving the first brief or supplying the data the first deliverable needs.
+- Car parts QR: activation is a worker completing a first real lookup at the shelf, not opening the page. Steps before that scan are the inventory to cut, while price privacy stays non negotiable.
+- Reels Studio and small business offers: first value is a published reel or a first WhatsApp inquiry traced to the work, not a delivered file or a viewed sample.
+
+## Limits, stated plainly
+
+This gate proves a first session reached a defined value event and that the definition is not leaking. It does not prove the product is worth paying for, that is the paid pilot and retention evidence over time. With the small numbers of a B2B pilot, rates are fragile: report counts beside every rate and treat one CEO as one observation, not a percentage. The upstream skill was studied as method, not installed, and its unsourced abandonment statistics were left out rather than repeated.
+
+## Sources
+
+- coreyhaines31/marketingskills, MIT, 70549 stars checked 2027-01-01, last pushed 2026-12-29: https://github.com/coreyhaines31/marketingskills. Onboarding skill version 2.0.8 and its minimum path to value reference studied at source, method rewritten in our own words, no text or code copied, nothing installed.
