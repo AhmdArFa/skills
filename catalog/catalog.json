@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-31",
-  "count": 107,
+  "snapshot_date": "2027-01-01",
+  "count": 108,
   "entries": [
     {
       "name": "awesome-design-md",
@@ -1820,6 +1820,23 @@
       "description": "Join fanout gate distilled 2026-12-31 from dbt generic tests and dbt-utils unique_combination_of_columns, equal_rowcount, cardinality_equality, relationships_where. Synthetic test: broken lookup kept 6 rows while salary moved 57000 to 64000, naive allowance join overstated salary to 59000, pre-aggregate pattern exact.",
       "url": "https://github.com/dbt-labs/dbt-utils",
       "verified": true
+    },
+    {
+      "name": "qaoa-optimization-gate",
+      "repo": null,
+      "set": "learned",
+      "category": "quantum",
+      "purpose": "Evaluate QAOA and quantum optimization claims: exact encoding and constraint handling, classical baseline on the same instances, expected objective and approximation ratio beside best sampled, full angle and shots cost, angle transfer measured, simulator separated from hardware noise",
+      "when_to_use": "Quantum optimization demos and posts, scheduling or partitioning formulated as MaxCut or QUBO, any quantum advantage claim reaching Ahmed",
+      "integration_status": "adopted",
+      "safety": "Farhi, Goldstone and Gutmann arXiv:1411.4028 read in full 2027-01-01, method rewritten in our own words, nothing installed, no hardware run, no advantage claimed. Synthetic graphs only. The 0.6924 bound is unweighted MaxCut on 3-regular graphs at p=1 and does not transfer by analogy.",
+      "snapshot_date": "2027-01-01",
+      "stars": null,
+      "license": "arXiv paper, facts cited, no text copied",
+      "pushed": null,
+      "description": "QAOA optimization gate distilled 2027-01-01. Exact statevector test: ring C8 F 6.0000/6.6667/7.0000 at p=1/2/3 matching n(2p+1)/(2p+2), cube Q3 p=1 ratio 0.6925 on the paper bound, Petersen ratios 0.8656/0.9254/0.9770, classical local search found every optimum instantly, 2 percent toy readout flips cut sampled mean 11.100 to 10.815.",
+      "url": null,
+      "verified": false
     }
   ]
 }
