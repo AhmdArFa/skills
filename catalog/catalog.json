@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2027-01-02",
- "count": 110,
+ "count": 111,
  "entries": [
   {
    "name": "awesome-design-md",
@@ -1871,6 +1871,23 @@
    "description": "LLM judge bias gate distilled 2027-01-02. Synthetic test 4000 pairs: single order wrong 781, swap conservative wrong 128 but ties 1667, S1 0.551 vs S2 0.945 showing the denominator trap; close pair consistency 0.231; padded identical answer won 96.9 percent of probes.",
    "url": null,
    "verified": false
+  },
+  {
+   "name": "manim",
+   "repo": "ManimCommunity/manim",
+   "set": "learned",
+   "category": "video",
+   "purpose": "Programmatic explainer animation: storyboard in beats with one idea each, narration matched timing, explicit object continuity by transform or fade, Arabic shaping tested in the first preview frame, honest animated data with flagged axis truncation, geometry checked in the plan, preview ring renders before final quality",
+   "when_to_use": "Quantum and data explainers, STAR mechanism video, animated charts that must stay honest, ten agent team video editor deliverables",
+   "integration_status": "adopted",
+   "safety": "MIT, 45341 stars checked 2027-01-02, last pushed 2027-01-02, release v0.22.1. Method rewritten in our own words as skills/explainer-scene-gate/, nothing installed, no code copied. Heavy dependency stack including ffmpeg, text stack, and LaTeX for formulas: install only with Ahmed approval, pin versions, check font licenses for client video. Arabic shaping and right to left order must be proven in a preview frame before any client promise.",
+   "snapshot_date": "2027-01-02",
+   "stars": 45341,
+   "license": "MIT",
+   "pushed": "2027-01-02",
+   "description": "Community animation engine for explanatory math videos, distilled 2027-01-02 into an explainer scene gate. Synthetic plan test: clean three beat plan 0 findings, broken plan 8 findings including timing drift, text density, off frame and overlapping boxes, unflagged truncated axis, orphan object.",
+   "url": "https://github.com/ManimCommunity/manim",
+   "verified": true
   }
  ]
 }
